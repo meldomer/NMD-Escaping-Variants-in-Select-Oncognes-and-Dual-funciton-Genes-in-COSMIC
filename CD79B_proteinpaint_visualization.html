@@ -1,0 +1,40 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head><meta charset="utf-8"></head>
+        <body>
+        <script src="https://proteinpaint.stjude.org/bin/proteinpaint.js" charset="utf-8"></script>
+        <div id="aaa" style="margin:10px"></div>
+        <script>
+        runproteinpaint({
+            genome: "hg38",
+            gene: "NM_000626",
+            nobox: 1,
+            noheader: 1,
+            tracks: [
+                {
+                    type: "mds3",
+                    name: "COSMIC NMD Escaping",
+                    custom_variants: [{"chr": "chr17", "pos": 63929267, "mname": "Glu217Ter", "class": "N", "dt": 1, "ref": "C", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63929295, "mname": "Tyr207Ter", "class": "N", "dt": 1, "ref": "A", "alt": "T", "occurrence": 1}, {"chr": "chr17", "pos": 63929295, "mname": "Tyr207Ter", "class": "N", "dt": 1, "ref": "A", "alt": "T", "occurrence": 1}, {"chr": "chr17", "pos": 63929297, "mname": "Thr206IlefsTer2", "class": "F", "dt": 1, "ref": "AGG", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63929305, "mname": "Ala205SerfsTer4", "class": "F", "dt": 1, "ref": "G", "alt": "GG", "occurrence": 1}, {"chr": "chr17", "pos": 63929313, "mname": "Ile201MetfsTer10", "class": "F", "dt": 1, "ref": "AA", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63929319, "mname": "Leu199ArgfsTer12", "class": "F", "dt": 1, "ref": "CA", "alt": "C", "occurrence": 1}, {"chr": "chr17", "pos": 63929436, "mname": "Glu197Ter", "class": "N", "dt": 1, "ref": "C", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63929437, "mname": "Tyr196Ter", "class": "N", "dt": 1, "ref": "G", "alt": "T", "occurrence": 1}, {"chr": "chr17", "pos": 63929437, "mname": "Tyr196Ter", "class": "N", "dt": 1, "ref": "G", "alt": "C", "occurrence": 1}, {"chr": "chr17", "pos": 63929437, "mname": "Tyr196Ter", "class": "N", "dt": 1, "ref": "G", "alt": "C", "occurrence": 1}, {"chr": "chr17", "pos": 63929437, "mname": "Tyr196Ter", "class": "N", "dt": 1, "ref": "G", "alt": "C", "occurrence": 1}, {"chr": "chr17", "pos": 63929437, "mname": "Tyr196Ter", "class": "N", "dt": 1, "ref": "G", "alt": "C", "occurrence": 1}, {"chr": "chr17", "pos": 63929445, "mname": "Met190ThrfsTer17", "class": "F", "dt": 1, "ref": "GATCTTCCTCCATG", "alt": "G", "occurrence": 1}, {"chr": "chr17", "pos": 63929454, "mname": "Glu191Ter", "class": "N", "dt": 1, "ref": "C", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63929459, "mname": "Gly189AlafsTer22", "class": "F", "dt": 1, "ref": "CC", "alt": "C", "occurrence": 1}, {"chr": "chr17", "pos": 63929461, "mname": "Asp185TrpfsTer14", "class": "F", "dt": 1, "ref": "AGCCTTGCTGTC", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63929466, "mname": "Lys187Ter", "class": "N", "dt": 1, "ref": "T", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63929466, "mname": "Lys187Ter", "class": "N", "dt": 1, "ref": "T", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63929466, "mname": "Lys187Ter", "class": "N", "dt": 1, "ref": "T", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63929466, "mname": "Lys187Ter", "class": "N", "dt": 1, "ref": "T", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63929784, "mname": "Leu179CysfsTer32", "class": "F", "dt": 1, "ref": "GG", "alt": "G", "occurrence": 1}, {"chr": "chr17", "pos": 63929792, "mname": "Pro176LeufsTer35", "class": "F", "dt": 1, "ref": "GG", "alt": "G", "occurrence": 1}],
+                },
+                {
+                    type: "mds3",
+                    name: "COSMIC NMD Subjected",
+                    custom_variants: [{"chr": "chr17", "pos": 63929771, "mname": "Lys183ArgfsTer28", "class": "F", "dt": 1, "ref": "TT", "alt": "T", "occurrence": 1}, {"chr": "chr17", "pos": 63929772, "mname": "Lys183Ter", "class": "N", "dt": 1, "ref": "T", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63930136, "mname": "Gln123Ter", "class": "N", "dt": 1, "ref": "TGA", "alt": "TAG", "occurrence": 1}, {"chr": "chr17", "pos": 63930144, "mname": "Tyr120Ter", "class": "N", "dt": 1, "ref": "G", "alt": "C", "occurrence": 1}, {"chr": "chr17", "pos": 63930200, "mname": "Glu102Ter", "class": "N", "dt": 1, "ref": "C", "alt": "A", "occurrence": 1}, {"chr": "chr17", "pos": 63930301, "mname": "Gly72ThrfsTer7", "class": "F", "dt": 1, "ref": "T", "alt": "TGGAGGCGCTGT", "occurrence": 1}],
+                },
+                {
+                    type: "mds3",
+                    name: "PTC in first 150 bp",
+                    custom_variants: [],
+                }
+            ],
+            mclassOverride: {'className': 'Variant Type', 'classes': {'N': {'label': 'NONSENSE', 'color': '#FFA500', 'desc': 'nonsense variant'}, 'F': {'label': 'FRAMESHIFT', 'color': '#FF0000', 'desc': 'frameshift variant'}}},
+            skewer: {
+                hlBoxColor: "red",
+                hlaachange: "Ala205SerfsTer4,Ile201MetfsTer10,Leu199ArgfsTer12,Glu197Ter,Tyr196Ter,Tyr196Ter,Tyr196Ter,Tyr196Ter,Tyr196Ter,Met190ThrfsTer17,Glu191Ter,Gly189AlafsTer22,Asp185TrpfsTer14,Lys187Ter,Lys187Ter,Lys187Ter,Lys187Ter,Leu179CysfsTer32,Pro176LeufsTer35"
+            }
+        });
+        </script>
+        </body>
+        </html>
+        

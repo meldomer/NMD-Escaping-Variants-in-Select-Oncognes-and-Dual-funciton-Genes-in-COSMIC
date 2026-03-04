@@ -1,0 +1,40 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head><meta charset="utf-8"></head>
+        <body>
+        <script src="https://proteinpaint.stjude.org/bin/proteinpaint.js" charset="utf-8"></script>
+        <div id="aaa" style="margin:10px"></div>
+        <script>
+        runproteinpaint({
+            genome: "hg38",
+            gene: "NM_053056",
+            nobox: 1,
+            noheader: 1,
+            tracks: [
+                {
+                    type: "mds3",
+                    name: "COSMIC NMD Escaping",
+                    custom_variants: [{"chr": "chr11", "pos": 69651184, "mname": "Gln264Ter", "class": "N", "dt": 1, "ref": "C", "alt": "T", "occurrence": 1}, {"chr": "chr11", "pos": 69651217, "mname": "Glu275Ter", "class": "N", "dt": 1, "ref": "G", "alt": "T", "occurrence": 1}, {"chr": "chr11", "pos": 69651217, "mname": "Glu275Ter", "class": "N", "dt": 1, "ref": "G", "alt": "T", "occurrence": 1}, {"chr": "chr11", "pos": 69651226, "mname": "Glu278Ter", "class": "N", "dt": 1, "ref": "G", "alt": "T", "occurrence": 1}, {"chr": "chr11", "pos": 69651232, "mname": "Glu280Ter", "class": "N", "dt": 1, "ref": "G", "alt": "T", "occurrence": 1}, {"chr": "chr11", "pos": 69651232, "mname": "Glu280Ter", "class": "N", "dt": 1, "ref": "G", "alt": "T", "occurrence": 1}, {"chr": "chr11", "pos": 69651232, "mname": "Glu280Ter", "class": "N", "dt": 1, "ref": "G", "alt": "T", "occurrence": 1}, {"chr": "chr11", "pos": 69651249, "mname": "Cys285Ter", "class": "N", "dt": 1, "ref": "C", "alt": "A", "occurrence": 1}, {"chr": "chr11", "pos": 69651249, "mname": "Cys285Ter", "class": "N", "dt": 1, "ref": "C", "alt": "A", "occurrence": 1}],
+                },
+                {
+                    type: "mds3",
+                    name: "COSMIC NMD Subjected",
+                    custom_variants: [{"chr": "chr11", "pos": 69643166, "mname": "Lys112ArgfsTer2", "class": "F", "dt": 1, "ref": "AA", "alt": "A", "occurrence": 1}, {"chr": "chr11", "pos": 69643196, "mname": "Glu122Ter", "class": "N", "dt": 1, "ref": "G", "alt": "T", "occurrence": 1}],
+                },
+                {
+                    type: "mds3",
+                    name: "PTC in first 150 bp",
+                    custom_variants: [],
+                }
+            ],
+            mclassOverride: {'className': 'Variant Type', 'classes': {'N': {'label': 'NONSENSE', 'color': '#FFA500', 'desc': 'nonsense variant'}, 'F': {'label': 'FRAMESHIFT', 'color': '#FF0000', 'desc': 'frameshift variant'}}},
+            skewer: {
+                hlBoxColor: "red",
+                hlaachange: "Gln264Ter"
+            }
+        });
+        </script>
+        </body>
+        </html>
+        
